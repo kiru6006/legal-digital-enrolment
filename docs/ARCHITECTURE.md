@@ -100,3 +100,4 @@ Every state transition (e.g., `SUBMITTED` $\to$ `UNDER_SCRUTINY` $\to$ `DEFICIEN
 - `action`: State change or comment
 - `notes`: Justification or deficiency remarks
 No UI allows editing or deleting audit events.
+

@@ -50,3 +50,4 @@ This document records the active status, working environment, and latest verifie
 ## Immediate Next Steps
 1. Perform automated or manual walkthrough of the Appendix B7 test script using `TEST_PLAN.md`.
 2. Keep `MEMORY.md` updated after any functional changes.
+

@@ -93,3 +93,4 @@ This test plan defines how to verify that the AEMS prototype satisfies statutory
   - All modified data persists from `localStorage`.
 - [ ] Click **"Reset Demo"** in header toolbar.
   - System confirms and restores pristine initial seed dataset.
+

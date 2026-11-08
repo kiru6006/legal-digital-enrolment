@@ -41,3 +41,4 @@ This log preserves key permanent architectural decisions and the context behind 
 - **Decision**: Output the Vite build to `dist/` and synchronize to `docs/` for GitHub Pages.
 - **Context**: GitHub Pages serves directly from the `/docs` folder on the `main` branch.
 - **Consequences**: Running `npm run build` followed by syncing to `docs/` enables instant deployment to the live public URL upon pushing to GitHub.
+

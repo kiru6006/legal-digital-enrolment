@@ -64,3 +64,4 @@ This document establishes the binding rules for developers and AI coding agents 
   - `feat(officer): add side-by-side discrepancy comparator`
   - `fix(theme): improve dark mode contrast on table borders`
   - `docs(tasks): mark M4 statutory committee milestone complete`
+

@@ -66,3 +66,4 @@ This living task list tracks the implementation phases of the AEMS interactive p
 - [x] **TASK-702**: Create root `.env.example` template for future backend integration.
 - [ ] **TASK-703**: Run full Playwright / automated scenario B7 validation.
 - [ ] **TASK-704**: Plan FastAPI + PostgreSQL production backend seam transition.
+

@@ -60,3 +60,4 @@ The prototype proves the end-to-end statutory scenario (**BRD Appendix B7**):
 1. An evaluator can run the complete Arjun Kumar end-to-end lifecycle in under 7 minutes without encountering broken buttons, blank screens, or dead-ends.
 2. Zero data loss during browser reloads (synced with `localStorage`).
 3. Fully functional on GitHub Pages with zero 404 errors on deep routes.
+
