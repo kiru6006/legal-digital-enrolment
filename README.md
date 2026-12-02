@@ -87,7 +87,7 @@ Ensure you have **Node.js (v18+)** and **npm** installed.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/kiru6006/legal-digital-enrolment-agent.git
+git clone https://github.com/kiru6006/legal-digital-enrolment.git
 cd legal-digital-enrolment-agent
 
 # 2. Install dependencies
@@ -122,7 +122,7 @@ The repository includes a ready-to-run GitHub Actions workflow at `.github/workf
 3. Under **Build and deployment &rarr; Source**, select **GitHub Actions**.
 4. The workflow will automatically trigger, build the TypeScript bundle, and publish the site to:
    ```
-   https://kiru6006.github.io/legal-digital-enrolment-agent/
+   https://kiru6006.github.io/legal-digital-enrolment/
    ```
 
 ---
